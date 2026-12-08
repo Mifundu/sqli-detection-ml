@@ -1,0 +1,17 @@
+{
+  "publication_date": "2026-12-08",
+  "files": [
+    {
+      "path": "notebooks/sqli_detection_comparative.ipynb",
+      "original_filename": "Détection_des_attaques_par_injection_SQL_étude_comparative_des_algorithmes_Random_Forest,_KNN_et_SVM(1).ipynb",
+      "bytes": 1814897,
+      "sha256": "80c3c9a7b50f6a64d67585fc369fdc399d1c52f6fad57377e9efd3c0432fd23c"
+    },
+    {
+      "path": "models/sqli_detection_model.joblib",
+      "original_filename": "sqli_detection_model.joblib",
+      "bytes": 80143,
+      "sha256": "49e2c4616916915a4971f529d9d327bdb5a425fc83fcf63f59e695c4b4d73a72"
+    }
+  ]
+}

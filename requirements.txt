@@ -1,0 +1,12 @@
+# Dépendances identifiées dans le notebook ; versions d'origine non fournies.
+# Cette liste n'est pas un fichier de verrouillage d'environnement.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+joblib
+tqdm
+jupyterlab
+gradio
